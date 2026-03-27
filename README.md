@@ -18,4 +18,4 @@ This demonstration is to illustrate the mechanics and dangers of an ARP spoofing
 
 
 ## Steps
-<a href = "https://github.com/ch1n4x4/VA-Mentorship-project/blob/main/Copy%20of%20CHINAZA_NNAMANI_VA_INITIATIVES_ETHICAL_HACKING_PROJECT.pdf">ARP Spoofing</a>
+<a href = "https://github.com/ch1n4x4/ARP-Spoofing/blob/main/ARP_SPOOFING_DEMO.pdf">ARP Spoofing</a>
